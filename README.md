@@ -13,9 +13,10 @@ Perombakan penuh situs resmi **Dinas Komunikasi, Informatika, Persandian, dan St
 
 ---
 
-## Dokumentasi Desain & Arsitektur
-- [DESIGN.md](./DESIGN.md) — Sistem desain lengkap (*color tokens*, tipografi `Newsreader` + `Inter` + `JetBrains Mono`, geometri bento `34px–38px`, *Natural Parallax Sandwich*, koreografi scroll, dan aksesibilitas).
-- [SITEMAP_REDESIGN.md](./SITEMAP_REDESIGN.md) — Hasil audit situs eksisting, pemetaan seluruh rute halaman, perbaikan bug kritis, dan blueprint 5 fase.
+## Sistem Desain & Arsitektur
+- **Gaya Visual:** *Atmospheric Editorial Minimalism* — memadukan fotografi alam bernuansa terang (*Natural Parallax Sandwich*) dengan kartu bento membulat (`34px–38px`) di atas kanvas `#fdfdfd`.
+- **Tipografi:** `Newsreader` (editorial serif), `Inter` (UI sans), dan `JetBrains Mono` (label teknis & metadata).
+- **Perombakan Total:** Menggantikan struktur lama yang macet oleh preloader dan inkonsistensi navigasi dengan 19 rute terstruktur, aksesibel, dan responsif penuh hingga layar `320px`.
 
 ## Halaman & Fitur Utama
 - **Beranda (`/`)** — Hero atmosferik yang meluruh menjadi header saat digulir (*scroll-driven*), kartu pratinjau *Help Desk* melayang di balik siluet padang rumput, Bento 2 kolom 4-tab dengan *olive progress bar*, Video Profil modal, Aplikasi Pandu, Berita, Agenda, Galeri Lightbox, Unduhan PDF, dan Struktur Organisasi.
