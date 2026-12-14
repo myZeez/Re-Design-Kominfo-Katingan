@@ -2,6 +2,17 @@
 
 Perombakan penuh situs resmi **Dinas Komunikasi, Informatika, Persandian, dan Statistik (DISKOMINFOSANTIK) Kabupaten Katingan** (`katingankab.go.id`) menggunakan **Laravel 13 + Tailwind CSS v4 + Vite 8** dengan pendekatan desain *Atmospheric Editorial Minimalism*.
 
+## Before & After
+
+| Before (`katingankab.go.id` Lama) | After (Redesign — Hero) |
+| :---: | :---: |
+| ![Before — Portal Lama DISKOMINFOSANTIK Katingan](docs/screenshots/before.jpg) | ![After — Hero Redesign DISKOMINFOSANTIK Katingan](docs/screenshots/after-hero.jpg) |
+
+### After — Scroll Fold & Bento Interaktif
+![After — Bento Interaktif Smart City Katingan](docs/screenshots/after-bento.jpg)
+
+---
+
 ## Dokumentasi Desain & Arsitektur
 - [DESIGN.md](./DESIGN.md) — Sistem desain lengkap (*color tokens*, tipografi `Newsreader` + `Inter` + `JetBrains Mono`, geometri bento `34px–38px`, *Natural Parallax Sandwich*, koreografi scroll, dan aksesibilitas).
 - [SITEMAP_REDESIGN.md](./SITEMAP_REDESIGN.md) — Hasil audit situs eksisting, pemetaan seluruh rute halaman, perbaikan bug kritis, dan blueprint 5 fase.
